@@ -8,10 +8,21 @@
 
 </div>
 
+> **Part of the [MLKBLK-IT ecosystem](https://github.com/MlkBlk-IT)** — local-first AI infrastructure,
+> CPU-only, documented honestly.
+>
+> **Stack:** [IcyLoom](https://github.com/MlkBlk-IT/icy-loom) (MCP tool gateway) ·
+> [Osiris](https://github.com/MlkBlk-IT/osiris) (context engine) ·
+> [KYRX](https://github.com/MlkBlk-IT/kyrx) (agent-fleet coordination) ·
+> [IcyCache](https://github.com/MlkBlk-IT/icycache) (LLM gateway + cache) ·
+> [Loom](https://github.com/MlkBlk-IT/mcp-loom-mcp) (portable context server)
+
+
 > **"See the vector memory, don't just query it."**
 > Local dashboard (3D similarity sphere) + MCP server for a [Qdrant](https://qdrant.tech) database.
 > Python **stdlib** on the server side · 100% local · 0 paid API · 0 Docker.
-## At a glance
+
+## At a glance
 
 | | |
 |---|---|
