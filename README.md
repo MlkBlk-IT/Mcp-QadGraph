@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<p align="center"><img src="https://raw.githubusercontent.com/MlkBlk-IT/Mcp-QadGraph/main/docs/mlkblk-banner-v2.svg" width="100%" alt="Mcp-QadGraph — Malik Belkacemi · MLKBLK-IT" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MlkBlk-IT/Mcp-QadGraph/main/docs/mlkblk-banner-v5.svg" width="100%" alt="Mcp-QadGraph — Malik Belkacemi · MLKBLK-IT" /></p>
 
 <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=for-the-badge&logo=javascript&logoColor=0b1f4d&labelColor=0b1f4d" /> <img src="https://img.shields.io/badge/Python%20stdlib-3776ab?style=for-the-badge&logo=python&logoColor=white&labelColor=0b1f4d" /> <img src="https://img.shields.io/badge/Qdrant-ea4335?style=for-the-badge&labelColor=0b1f4d" /> <img src="https://img.shields.io/badge/100%25%20local%20%C2%B7%200%20paid%20API%20%C2%B7%200%20Docker-4285f4?style=for-the-badge&labelColor=0b1f4d" />
 
@@ -31,6 +31,16 @@
 | **Tools** | 9 MCP tools — see *Exposed MCP tools (9)* |
 
 ---
+
+## What's new — 2026-11-28 — Repository hygiene & unified visuals
+
+| Tag | Change | Evidence |
+|---|---|---|
+| 🔐 security | Full-history secret scan | gitleaks 8.30.1 · all branches · 0 findings |
+| 🧹 privacy | Git history sanitised: author identity → GitHub noreply; local network details redacted | verified on a fresh clone: 0 occurrences |
+| 🛡️ hardening | GitHub secret scanning + push protection enabled | repository settings |
+| 🎨 visuals | Unified MLKBLK banner v5 (same design system as the profile) | `docs/mlkblk-banner-v5.svg` |
+| ⚠️ note | Commit SHAs changed with the history rewrite — re-clone, or `git fetch && git reset --hard origin/<branch>` | — |
 
 ## The problem
 
