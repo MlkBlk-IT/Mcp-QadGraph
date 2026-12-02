@@ -32,6 +32,13 @@
 
 ---
 
+## What's new — 2026-12-02 — Unified visuals & portfolio sync
+
+| Tag | Change | Evidence |
+|---|---|---|
+| 🎨 ecosystem | Unified profile-hosted MLKBLK banner v5 + MLKBLK-IT ecosystem cross-link | commit `6ba15a3` (2026-11-30) |
+| 🔄 sync | Portfolio-wide timestamp & status synchronization across all MLKBLK-IT repos | 2026-12-02 |
+
 ## What's new — 2026-11-28 — Repository hygiene & unified visuals
 
 | Tag | Change | Evidence |
