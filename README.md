@@ -5,6 +5,8 @@
 <p align="center"><img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/mlkblk-banner-v5.svg" width="100%" alt="MLKBLK — AI infrastructure & agent-platform builder" /></p>
 
 <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=for-the-badge&logo=javascript&logoColor=0b1f4d&labelColor=0b1f4d" /> <img src="https://img.shields.io/badge/Python%20stdlib-3776ab?style=for-the-badge&logo=python&logoColor=white&labelColor=0b1f4d" /> <img src="https://img.shields.io/badge/Qdrant-ea4335?style=for-the-badge&labelColor=0b1f4d" /> <img src="https://img.shields.io/badge/100%25%20local%20%C2%B7%200%20paid%20API%20%C2%B7%200%20Docker-4285f4?style=for-the-badge&labelColor=0b1f4d" />
+<a href="https://github.com/MlkBlk-IT/Mcp-QadGraph/releases"><img src="https://img.shields.io/github/downloads/MlkBlk-IT/Mcp-QadGraph/total?style=for-the-badge&logo=github&label=Downloads&labelColor=0b1f4d&color=22c55e" alt="Downloads" /></a>
+<a href="https://github.com/MlkBlk-IT/Mcp-QadGraph"><img src="https://komarev.com/ghpvc/?username=MlkBlk-IT-Mcp-QadGraph&style=for-the-badge&color=0ea5e9&label=PAGE+VIEWS&labelColor=0b1f4d" alt="Page Views" /></a>
 
 </div>
 
